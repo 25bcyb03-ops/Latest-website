@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABHIJIT P | Digital Architect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="liquid-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">ABHIJITH P.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#projects">Work</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <div class="glass-panel hero-panel">
+                <span class="premium-badge">Digital Architect & Developer</span>
+                <h1 class="hero-title">Engineering Fluid Digital Experiences.</h1>
+                <p class="hero-subtitle">I design and build premium web applications that prioritize flawless performance, scalable architecture, and immersive user interfaces.</p>
+                <div class="btn-group">
+                    <a href="#projects" class="glass-btn primary">View Portfolio</a>
+                    <a href="#contact" class="glass-btn secondary">Start a Project</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="section">
+            <h2 class="section-title">Core Expertise</h2>
+            <div class="grid-3">
+                <div class="glass-panel feature-card">
+                    <h3>Frontend Engineering</h3>
+                    <p>Crafting pixel-perfect, responsive interfaces using React, Next.js, and modern CSS architectures with smooth, hardware-accelerated animations.</p>
+                </div>
+                <div class="glass-panel feature-card">
+                    <h3>Backend Architecture</h3>
+                    <p>Designing robust, secure RESTful APIs and microservices using Node.js, Express, and highly optimized database structures.</p>
+                </div>
+                <div class="glass-panel feature-card">
+                    <h3>System Optimization</h3>
+                    <p>Focusing on zero-latency data delivery, clean code practices, and seamless cross-platform functionality.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">Selected Work</h2>
+            <div class="grid-2">
+                <div class="glass-panel project-card">
+                    <h3>AI Analytics Dashboard</h3>
+                    <p>A high-fidelity data visualization platform allowing users to track metrics in real-time through custom graphical interfaces.</p>
+                    <div class="tags"><span>React</span><span>Node.js</span><span>D3.js</span></div>
+                </div>
+                <div class="glass-panel project-card">
+                    <h3>Premium E-Commerce</h3>
+                    <p>A fully integrated digital storefront featuring fluid page transitions, secure cart state management, and an encrypted payment gateway.</p>
+                    <div class="tags"><span>MongoDB</span><span>Express</span><span>Stripe</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+            <h2 class="section-title text-center">Professional Certifications</h2>
+            <div class="glass-panel marquee-container">
+                <div class="marquee-track">
+                    <div class="cert-item"><img src="images/cert1.jpg" alt="Certificate 1" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+1'"></div>
+                    <div class="cert-item"><img src="images/cert2.jpg" alt="Certificate 2" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+2'"></div>
+                    <div class="cert-item"><img src="images/cert3.jpg" alt="Certificate 3" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+3'"></div>
+                    <div class="cert-item"><img src="images/cert4.jpg" alt="Certificate 4" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+4'"></div>
+                    <div class="cert-item"><img src="images/cert5.jpg" alt="Certificate 5" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+5'"></div>
+                    
+                    <div class="cert-item"><img src="images/cert1.jpg" alt="Certificate 1" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+1'"></div>
+                    <div class="cert-item"><img src="images/cert2.jpg" alt="Certificate 2" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+2'"></div>
+                    <div class="cert-item"><img src="images/cert3.jpg" alt="Certificate 3" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+3'"></div>
+                    <div class="cert-item"><img src="images/cert4.jpg" alt="Certificate 4" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+4'"></div>
+                    <div class="cert-item"><img src="images/cert5.jpg" alt="Certificate 5" onerror="this.src='https://via.placeholder.com/300x200/1e1e2f/ffffff?text=Cert+5'"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title text-center">Initiate Communication</h2>
+            <div class="glass-panel form-container">
+                <form id="contactForm" class="premium-form">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <textarea id="message" rows="5" placeholder="Project Requirements..." required></textarea>
+                    <button type="submit" class="glass-btn primary w-100">Transmit Data</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.textContent;
+            btn.textContent = 'Processing...';
+
+            const data = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                message: document.getElementById('message').value
+            };
+
+            try {
+                const response = await fetch('http://localhost:3009/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                if(response.ok) {
+                    alert('Transmission successful. ABHIJIT has received your data.');
+                    e.target.reset();
+                } else {
+                    alert('System error. Please try again.');
+                }
+            } catch (error) {
+                alert('Connection timeout. Ensure the server is running on Port 3009.');
+            } finally {
+                btn.textContent = originalText;
+            }
+        });
+    </script>
+</body>
+</html>
